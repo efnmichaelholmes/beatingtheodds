@@ -1,0 +1,49 @@
+# ============================================
+# BEAT THE ODDS - ENVIRONMENT VARIABLES
+# ============================================
+# IMPORTANT: This file should NEVER be committed to Git!
+# Copy this to .env and fill in your actual values
+
+# Server Configuration
+PORT=5000
+NODE_ENV=production
+
+# Security - JWT Secret (Generate a secure random string!)
+# You can generate one at: https://generate-secret.vercel.app/32
+JWT_SECRET=your-super-secret-jwt-key-change-this-to-random-string
+
+# Email Configuration (Optional - for notifications)
+# You'll need to create an App Password in Gmail: https://support.google.com/mail/answer/185833
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USER=your-email@gmail.com
+EMAIL_PASS=your-app-specific-password
+
+# Frontend API URL
+# For local development:
+REACT_APP_API_URL=http://localhost:5000
+
+# For production (after deploying backend):
+# REACT_APP_API_URL=https://your-backend-url.onrender.com
+
+# ============================================
+# DEPLOYMENT NOTES:
+# ============================================
+# 
+# 1. For Render.com:
+#    - Don't use this file directly
+#    - Add these as Environment Variables in Render dashboard
+#    - Render can auto-generate JWT_SECRET for you
+#
+# 2. For Vercel:
+#    - Add these in Project Settings → Environment Variables
+#
+# 3. For Railway:
+#    - Add these in Variables tab
+#
+# 4. Security Best Practices:
+#    - Use strong, random JWT_SECRET (at least 32 characters)
+#    - Never commit this file to Git
+#    - Use different secrets for dev/staging/production
+#    - Rotate secrets regularly
+#    - Use Gmail App Passwords, not your actual password
